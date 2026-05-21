@@ -1,0 +1,53 @@
+.events-page{
+  background:#fff8e7;
+}
+
+.events-hero{
+  background:linear-gradient(to right,#b91c1c,#dc2626);
+
+  color:white;
+
+  text-align:center;
+
+  padding:100px 20px;
+}
+
+.events-hero h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.events-container{
+  padding:100px 60px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(300px,1fr));
+
+  gap:30px;
+}
+
+.event-card{
+  background:white;
+
+  padding:35px;
+
+  border-left:8px solid #facc15;
+
+  border-radius:12px;
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.event-card h2{
+  color:#b91c1c;
+
+  margin-bottom:20px;
+}
+
+.event-card p{
+  font-weight:600;
+
+  margin-bottom:15px;
+}

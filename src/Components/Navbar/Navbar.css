@@ -1,0 +1,151 @@
+/* Global Reset to ensure layout calculation safety */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 16px; /* Mobile-friendly padding */
+  background: linear-gradient(to right, #E93816, #5A050B);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* ==========================================
+   BASE LOGO STYLES (Mobile View Sizes)
+   ========================================== */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+
+.logo-img {
+  width: 45px;          /* Mobile width */
+  height: 45px;         /* Mobile height */
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: white;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.logo-heading {
+  font-family: 'Samarkan', serif; 
+  font-size: 22px;      /* Mobile font size */
+  font-weight: 700;
+  color: #FCF508; 
+  margin: 0;
+  line-height: 1.1;
+}
+
+.logo-subtitle {
+  font-family: 'Papyrus', serif;
+  font-size: 11px;      /* Mobile font size */
+  color: white;
+  margin: 2px 0 0 0;
+  letter-spacing: 0.5px;
+}
+
+/* Navigation Links - Mobile Default Hidden Menu */
+.nav-links {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to right, #E93816, #5A050B);
+  flex-direction: column;
+  padding: 30px 0;
+  display: none;
+  box-sizing: border-box;
+  list-style: none;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-links.active {
+  display: flex;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #FCF508;
+}
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.menu-icon span {
+  width: 28px;
+  height: 3px;
+  background: white;
+}
+
+/* ==========================================
+   LAPTOP / DESKTOP VIEWPORTS (Width > 768px)
+   Exactly 1.2x larger than mobile base sizes
+   ========================================== */
+@media screen and (min-width: 769px) {
+  .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Keeps the navbar layered over the pinned sliding images */
+    padding: 20px 60px; /* Spacious laptop padding */
+  }
+
+  .menu-icon {
+    display: none; /* Hide hamburger menu on desktop */
+  }
+
+  .nav-links {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    padding: 0;
+    background: transparent;
+    gap: 30px;
+  }
+
+  /* 1.2x Scaling Application */
+  .logo-container {
+    gap: 15px;            /* 12px * 1.2 = ~15px */
+  }
+
+  .logo-img {
+    width: 74px;          /* 45px * 1.2 = 54px */
+    height: 74px;         /* 45px * 1.2 = 54px */
+  }
+
+  .logo-heading {
+    font-size: 43px;    /* 22px * 1.2 = 26.4px */
+  }
+  .logo-subtitle {
+    font-size: 20px;    /* 11px * 1.2 = 13.2px */
+  }
+}
