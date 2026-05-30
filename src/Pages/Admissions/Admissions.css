@@ -4,7 +4,7 @@
 
 .admissions-hero{
   background:linear-gradient(to right,#E93816, #5A050B);
-  
+
   color:white;
 
   text-align:center;
@@ -40,12 +40,16 @@
   box-shadow:0 5px 15px rgba(0,0,0,0.08);
 
   transition:0.3s;
+
+  cursor:pointer;
 }
 
 .admission-card:hover{
-  background:#facc15;
+  background:#FCF508;
 
   transform:translateY(-10px);
+
+  cursor:pointer;
 }
 
 .admission-card h2{

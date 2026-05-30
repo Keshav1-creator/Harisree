@@ -1,6 +1,9 @@
 import "./Admissions.css";
+import { useNavigate } from "react-router-dom";
+
 
 function Admissions() {
+  const navigate = useNavigate();
 
   return (
 
@@ -18,8 +21,10 @@ function Admissions() {
 
       <section className="admissions-container">
 
-        <div className="admission-card">
-
+        <div 
+          className="admission-card" 
+          onClick={() => navigate("/courses")}
+        >
           <h2>Step 1</h2>
 
           <p>

@@ -18,13 +18,77 @@ function Courses() {
       <section className="courses-container">
 
         <div className="course-card">
+          <h2>🎤Classical Music (Carnatic)</h2>
+
+          <p>
+            Learn the fundamentals of Carnatic music, including ragas, talas, and vocal techniques.
+          </p>
+
+          <span>Class Duration: 1 Hour<br></br></span>
+
+          <span>Frequency: Weekly Once<br></br></span>
+
+          <span>Monthly Classes: 4</span>
+
+        </div>
+
+        <div className="course-card">
+          <h2>🎻 Violin (Eastern)</h2>
+
+          <p>
+            Learn the fundamentals of Violin, get to know Ragas, Talas, Gamakas and bowing techniques.
+          </p>
+
+          <span>Class Duration: 1 Hour<br></br></span>
+
+          <span>Frequency: Weekly Once<br></br></span>
+
+          <span>Monthly Classes: 4</span>
+
+        </div>
+
+        <div className="course-card">
+          <h2>🪈 Flute (Carnatic and Hindustani)</h2>
+
+          <p>
+            Learn the fundamentals of Flute, including breath control, finger techniques, and improvisation.
+          </p>
+
+          <span>Class Duration: 1 Hour<br></br></span>
+
+          <span>Frequency: Weekly Once<br></br></span>
+
+          <span>Monthly Classes: 4</span>
+
+        </div>
+
+        <div className="course-card">
+          <h2>🪘 Tabala</h2>
+
+          <p>
+            Rhythm training and professional Tabala performance techniques.
+          </p>
+
+          <span>Class Duration: 1 Hour<br></br></span>
+
+          <span>Frequency: Weekly Once<br></br></span>
+
+          <span>Monthly Classes: 4</span>
+
+        </div>
+
+        <div className="course-card">
           <h2>🎹 Keyboard & Piano</h2>
 
           <p>
             Learn classical, western, and contemporary piano techniques.
           </p>
 
-          <span>Duration: 6 Months</span>
+          <span>Class Duration: 1 Hour<br></br></span>
+
+          <span>Frequency: Weekly Once<br></br></span>
+
+          <span>Monthly Classes: 4</span>
         </div>
 
         <div className="course-card">
@@ -34,22 +98,30 @@ function Courses() {
             Acoustic and electric guitar lessons from beginner to advanced.
           </p>
 
-          <span>Duration: 6 Months</span>
+          <span>Class Duration: 1 Hour<br></br></span>
+
+          <span>Frequency: Weekly Once<br></br></span>
+
+          <span>Monthly Classes: 4</span>
         </div>
 
         <div className="course-card">
-          <h2>🎤 Vocal Training</h2>
+          <h2>🎤 Karaoke classes</h2>
 
           <p>
-            Carnatic, western, and stage performance vocal coaching.
+            Stage performance vocal coaching.
           </p>
 
-          <span>Duration: 1 Year</span>
+          <span>Class Duration: 1 Hour<br></br></span>
+
+          <span>Frequency: Weekly Once<br></br></span>
+
+          <span>Monthly Classes: 4</span>
         </div>
 
         <div className="course-card">
-          <h2>🥁 Drums</h2>
-
+          <h2>Dance</h2>
+          
           <p>
             Rhythm training and professional drum performance techniques.
           </p>
