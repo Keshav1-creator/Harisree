@@ -15,6 +15,9 @@ function Navbar() {
           <span className="logo-subtitle">Jeevan's Music Academy</span>
         </div>
       </div>
+      <Link className="logo-shop-link" to="/products" aria-label="Visit the Harisree music shop">
+        Harisree Musicals <span aria-hidden="true">↗</span>
+      </Link>
 
       <ul className={menuOpen ? "nav-links active" : "nav-links"}>
         <li><Link to="/">Home</Link></li>

@@ -1,10 +1,8 @@
 .footer{
-  background:linear-gradient(to right,#E93816,#5A050B);
-
-
-  color:white;
-
+  background:#251416;
+  color:#e8d9d2;
   text-align:center;
-
-  padding:25px;
+  padding:28px 20px;
+  font-size:.8rem;
+  letter-spacing:.02em;
 }

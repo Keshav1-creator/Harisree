@@ -16,6 +16,7 @@ import Faculty from "./Pages/Faculty/Faculty";
 import Events from "./Pages/Events/Events";
 import Admissions from "./Pages/Admissions/Admissions";
 import Contact from "./Pages/Contact/Contact";
+import Products from "./Pages/Products/Products";
 
 import "./App.css";
 
@@ -44,6 +45,7 @@ const App = () => {
             <Route path="/admissions" element={<Admissions />} />
 
             <Route path="/contact" element={<Contact />} />
+            <Route path="/products" element={<Products />} />
 
             {/* 404 Page */}
             <Route
