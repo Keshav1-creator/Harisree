@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { Link } from "react-router-dom";
-import { SITE, whatsappLink } from "../../data/site";
+import { SITE } from "../../data/site";
 import { FACULTY } from "../../data/faculty";
 import { EVENTS } from "../../data/events";
 import { COURSES } from "../../data/courses";
@@ -19,11 +19,11 @@ import EventCard from "../../components/sections/EventCard/EventCard";
 import JoinCTA from "../../components/sections/JoinCTA/JoinCTA";
 import styles from "./Home.module.css";
 
-const REASONS = [
-  { icon: "heart", title: "Small, caring classes", text: "Patient attention and honest feedback for every learner.", tone: "" },
-  { icon: "book", title: "Rooted in tradition", text: "Strong Carnatic and Western foundations, taught in a lively way.", tone: "tile--cream" },
-  { icon: "stage", title: "Real stage experience", text: "Concerts, recitals and workshops through the year.", tone: "tile--blush" },
-  { icon: "pin", title: "Close to home", text: `Two centres, at ${SITE.centres.map((c) => c.name).join(" and ")}.`, tone: "tile--leaf" },
+// Copy on this page is the live site's wording (home, faculty and events pages).
+const HIGHLIGHTS = [
+  { icon: "heart", title: "Learn with care", text: "Small, encouraging sessions shaped around every student.", tone: "" },
+  { icon: "stage", title: "Perform with confidence", text: "Build real stage experience through concerts and recitals.", tone: "tile--cream" },
+  { icon: "spark", title: "Grow for life", text: "A creative foundation that lasts beyond the classroom.", tone: "tile--leaf" },
 ];
 
 export default function Home() {
@@ -62,14 +62,13 @@ export default function Home() {
         <div className="wrap">
           <div className={styles.heroGrid}>
             <div data-hero>
-              <h1 id="hero-title" className="h1">Learn the music you love, at any age</h1>
+              <h1 id="hero-title" className="h1">Where every note finds its voice.</h1>
               <p className={`lead ${styles.lead}`}>
-                Carnatic vocal, violin, flute, tabla, keyboard, guitar, karaoke and classical dance. Patient teachers,
-                small classes and real stage experience, for children and adults.
+                Thoughtful music education for curious beginners, committed learners, and every dream in between.
               </p>
               <div className={styles.actions}>
-                <Button href={whatsappLink()} icon="whatsapp">Enquire on WhatsApp</Button>
-                <Button to="/courses" variant="ghost">Browse courses</Button>
+                <Button to="/courses">Explore courses</Button>
+                <Button to="/contact" variant="ghost">Talk to us</Button>
               </div>
               <div className={styles.places}>
                 {SITE.centres.map((c) => (
@@ -86,7 +85,7 @@ export default function Home() {
                 <i><Icon name="note" /></i><span>{COURSES.length} courses<small>for every age</small></span>
               </div>
               <div className={`${styles.tag} ${styles.tag2}`} data-tag>
-                <i><Icon name="stage" /></i><span>Annual concert<small>students on stage</small></span>
+                <i><Icon name="stage" /></i><span>Annual Music Concert<small>live performances</small></span>
               </div>
             </div>
           </div>
@@ -99,17 +98,10 @@ export default function Home() {
         <div className="wrap">
           <SectionHead
             id="courses-title"
-            title="Pick your instrument"
-            intro="Eight courses in three families. Every one starts from the very first lesson."
-            link={{ to: "/courses", label: "See course details" }}
+            title="Choose your rhythm."
+            link={{ to: "/courses", label: "View all courses" }}
           />
           <CourseFamilies />
-          <p className={styles.famNote} data-reveal>
-            Our faculty also teach veena and drawing.{" "}
-            <a className="tlink" href={whatsappLink("Hi Harisree! I'd like to know the timings for veena and drawing classes.")} target="_blank" rel="noopener noreferrer">
-              Ask about timings
-            </a>
-          </p>
         </div>
       </section>
 
@@ -117,9 +109,9 @@ export default function Home() {
         <div className="wrap">
           <SectionHead
             id="faculty-title"
-            title="Your teachers"
-            intro="Experienced musicians who meet every student with patience and encouragement."
-            link={{ to: "/faculty", label: "About the faculty" }}
+            title="Teachers who inspire the next note."
+            intro="Dedicated teachers who meet every student with expertise, patience and encouragement."
+            link={{ to: "/faculty", label: "Meet the mentors" }}
           />
           <div className={styles.teachers} data-stagger>
             {FACULTY.map((t) => <TeacherCard key={t.name} teacher={t} />)}
@@ -132,12 +124,15 @@ export default function Home() {
       <section className={`section ${styles.why}`} aria-labelledby="why-title">
         <div className={`wrap ${styles.whyGrid}`}>
           <div data-reveal>
-            <h2 className="h2" id="why-title">Why families choose Harisree</h2>
-            <p className={styles.intro}>Great teaching helps every student find a deeper connection with music. This is what it looks like in class.</p>
+            <h2 className="h2" id="why-title">More than lessons. A lifelong love of music.</h2>
+            <p className={styles.intro}>
+              At Harisree, students learn the craft behind the music in a warm, focused environment. Our classes blend
+              strong fundamentals with joyful discovery.
+            </p>
             <div className={styles.whyPhoto}><Photo name="guitar" alt="A student's hands on an acoustic guitar" sizes="(max-width: 1080px) 100vw, 440px" /></div>
           </div>
           <div className={styles.points} data-stagger>
-            {REASONS.map((r) => (
+            {HIGHLIGHTS.map((r) => (
               <div key={r.title} className={`tile ${r.tone}`}>
                 <span className="tile__icon"><Icon name={r.icon} /></span>
                 <h3>{r.title}</h3>
@@ -152,9 +147,9 @@ export default function Home() {
         <div className="wrap">
           <SectionHead
             id="events-title"
-            title="On stage at Harisree"
-            intro="Performing is part of learning. Come and cheer someone on."
-            link={{ to: "/events", label: "See event dates" }}
+            title="Moments worth showing up for."
+            intro="We believe performance is a beautiful part of learning. Join us, cheer someone on, or discover something new."
+            link={{ to: "/events", label: "See all events" }}
           />
           <div className={styles.events} data-stagger>
             {EVENTS.map((e) => <EventCard key={e.id} event={e} showDate={false} />)}
@@ -162,7 +157,16 @@ export default function Home() {
         </div>
       </section>
 
-      <JoinCTA />
+      <JoinCTA
+        title="Find the confidence to be heard."
+        text="From the very first note to the spotlight, our teachers make every milestone feel possible."
+        actions={
+          <>
+            <Button variant="deep" to="/admissions">Start your journey</Button>
+            <Button variant="ghost" to="/contact">Talk to us</Button>
+          </>
+        }
+      />
     </div>
   );
 }

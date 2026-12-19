@@ -14,11 +14,11 @@ export default function VoiceQuote({ showNumbers = true }) {
         </figure>
         {showNumbers && (
           <div className={styles.nums} data-stagger>
-            <div className={styles.num}><b>{COURSES.length}</b><span>Courses, from Carnatic to keyboard</span></div>
+            <div className={styles.num}><b>{COURSES.length}</b><span>Courses</span></div>
             <div className={styles.num}><b>{FACULTY.length}</b><span>Teachers</span></div>
             <div className={`${styles.num} ${styles.wide}`}>
               <b>{SITE.centres.length}</b>
-              <span>Centres in {SITE.city}: {SITE.centres.map((c) => c.name).join(" and ")}</span>
+              <span>Centres: {SITE.centres.map((c) => c.name).join(" and ")}</span>
             </div>
           </div>
         )}

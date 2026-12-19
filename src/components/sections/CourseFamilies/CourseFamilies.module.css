@@ -1,6 +1,7 @@
 .families { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 20px; align-items: start; }
 .family { border-radius: var(--radius-lg); padding: var(--space-6); background: var(--fam-bg); }
-.family h3 { font-size: 22px; line-height: 1.2; display: flex; align-items: center; gap: 10px; margin-bottom: var(--space-4); }
+.family h3 { font-size: 22px; line-height: 1.2; display: flex; align-items: center; gap: 10px; }
+.famText { margin: 8px 0 var(--space-4); font-size: 15px; color: var(--color-text-2); }
 .family h3 i { width: 36px; height: 36px; border-radius: 12px; background: var(--fam); display: grid; place-items: center; color: #fff; }
 .family h3 i svg { width: 20px; height: 20px; }
 .family ul { list-style: none; display: grid; gap: var(--space-2); }
