@@ -1,70 +1,50 @@
-# Getting Started with Create React App
+# Harisree Jeevan's Music Academy
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Website for Harisree Jeevan's Music Academy, Kozhikode. React 19 + Vite, deployed to Cloudflare (static assets with SPA fallback, see `wrangler.jsonc`).
 
-## Available Scripts
+## Scripts
 
-In the project directory, you can run:
+```bash
+npm install
+npm run dev       # local dev server
+npm run build     # production build into dist/
+npm run preview   # serve the production build
+```
 
-### `npm start`
+## Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```
+public/
+  icons/                 PWA and touch icons (manifest.json points here)
+  images/                logo and logo mark (PNG + WebP)
+  images/photos/         photos, each as 480w and 800w in WebP with a JPEG fallback
+src/
+  main.jsx               entry
+  index.css              design tokens (colour, type, spacing, radius, motion) and shared
+                         primitives: .wrap .section .btn .tlink .card .tile .pill .frame
+  app/                   router setup; pages other than Home are lazy-loaded
+  components/
+    layout/              SiteLayout, Navbar, Footer, ScrollToTop
+    ui/                  small building blocks: Button, Icon, Photo, BrandMark, SectionHead
+    sections/            page sections reused across pages: PageHero, SwaraKeys,
+                         CourseFamilies, TeacherCard, VoiceQuote, EventCard, JoinCTA
+  pages/<Page>/          one folder per route: <Page>.jsx + <Page>.module.css
+  data/                  all site content: contact details, courses, faculty, events,
+                         admission steps, shop catalogue
+  hooks/                 useReveal (GSAP scroll reveal), usePageMeta (title + description)
+  lib/                   gsap setup, swara audio, date helpers, image helpers
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Conventions
 
-### `npm test`
+- **Content lives in `src/data/`.** Change a phone number, course or event there and every page updates.
+- **Styling**: global tokens and primitives in `src/index.css`; everything else in CSS Modules next to the component.
+- **Images**: use `<Photo name="violin" />` for local photos. It serves WebP with a JPEG fallback, sized with `srcset`, and lazy-loads unless `priority` is set. To add a photo, put `name-480` and `name-800` (`.webp` and `.jpg`) in `public/images/photos/` and add its size to `DIMENSIONS` in `src/components/ui/Photo.jsx`.
+- **Motion**: add `data-reveal` to an element, or `data-stagger` to a parent, inside a page that calls `useReveal`. GSAP does nothing when the visitor prefers reduced motion. Hover effects use the CSS `translate` and `scale` properties so they never conflict with GSAP transforms.
+- **Breakpoints**: 1080px (tablet, navigation collapses to the menu) and 640px (phone). Some components add 360px and 480px tweaks.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Before going live
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- `src/data/events.js`: the year of each event was assumed (2026). Confirm.
+- `src/data/products.js`: star ratings and review counts are hidden until verified (`RATINGS_VERIFIED`). Confirm prices, the "Free delivery, ships in 2–4 days" line, and replace hotlinked or stand-in product photos.
+- Replace the Unsplash stock photos in `public/images/photos/` with the academy's own photos, and add teacher portraits.

@@ -59,7 +59,13 @@ export default function Navbar() {
             <Icon name={open ? "close" : "menu"} />
             Menu
           </button>
-          <nav id={sheetId} className={styles.sheet} data-open={open} aria-label="Main" hidden={!open}>
+          <nav
+            id={sheetId}
+            className={styles.sheet}
+            aria-label="Main"
+            hidden={!open}
+            onClick={(e) => e.target.closest("a") && setOpen(false)}
+          >
             {NAV_LINKS.map((l) => (
               <NavLink key={l.to} to={l.to} className={linkClass}>{l.label}</NavLink>
             ))}
