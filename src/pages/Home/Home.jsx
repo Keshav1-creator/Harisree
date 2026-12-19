@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { SITE } from "../../data/site";
 import { FACULTY } from "../../data/faculty";
 import { EVENTS } from "../../data/events";
-import { COURSES } from "../../data/courses";
 import { gsap, useGSAP, MOTION_OK } from "../../lib/gsap";
 import useReveal from "../../hooks/useReveal";
 import usePageMeta from "../../hooks/usePageMeta";
@@ -62,6 +61,7 @@ export default function Home() {
         <div className="wrap">
           <div className={styles.heroGrid}>
             <div data-hero>
+              <p className={styles.kicker}>{SITE.name}</p>
               <h1 id="hero-title" className="h1">Where every note finds its voice.</h1>
               <p className={`lead ${styles.lead}`}>
                 Thoughtful music education for curious beginners, committed learners, and every dream in between.
@@ -82,10 +82,13 @@ export default function Home() {
               <div className={styles.pRound} data-photo data-depth="10"><Photo name="mic" priority sizes="(max-width: 640px) 38vw, 220px" /></div>
               <div className={styles.pWide} data-photo data-depth="7"><Photo name="piano" sizes="(max-width: 640px) 40vw, 230px" /></div>
               <div className={`${styles.tag} ${styles.tag1}`} data-tag>
-                <i><Icon name="note" /></i><span>{COURSES.length} courses<small>for every age</small></span>
+                <i><Icon name="note" /></i><span>Learn the music you love.</span>
+              </div>
+              <div className={styles.seal} data-tag>
+                <span>Est.</span><b>Music<br />with meaning</b>
               </div>
               <div className={`${styles.tag} ${styles.tag2}`} data-tag>
-                <i><Icon name="stage" /></i><span>Annual Music Concert<small>live performances</small></span>
+                <i><Icon name="stage" /></i><span>Annual Music Concert<small>Main auditorium • 5:30 PM</small></span>
               </div>
             </div>
           </div>
@@ -149,7 +152,7 @@ export default function Home() {
             id="events-title"
             title="Moments worth showing up for."
             intro="We believe performance is a beautiful part of learning. Join us, cheer someone on, or discover something new."
-            link={{ to: "/events", label: "See all events" }}
+            link={{ to: "/events", label: "Enquire about events" }}
           />
           <div className={styles.events} data-stagger>
             {EVENTS.map((e) => <EventCard key={e.id} event={e} showDate={false} />)}
@@ -163,7 +166,6 @@ export default function Home() {
         actions={
           <>
             <Button variant="deep" to="/admissions">Start your journey</Button>
-            <Button variant="ghost" to="/contact">Talk to us</Button>
           </>
         }
       />

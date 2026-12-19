@@ -3,7 +3,6 @@ export const SITE = {
   name: "Harisree Jeevan's Music Academy",
   shortName: "Harisree",
   subtitle: "Jeevan's Music Academy",
-  city: "Kozhikode",
   whatsapp: "919744547790",
   email: "jeevannandan@gmail.com",
   phones: [
@@ -23,11 +22,12 @@ export const SITE = {
 };
 
 export const NAV_LINKS = [
+  { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/courses", label: "Courses" },
   { to: "/faculty", label: "Faculty" },
   { to: "/events", label: "Events" },
-  { to: "/products", label: "Shop" },
+  { to: "/products", label: "Harisree Musicals" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -37,8 +37,3 @@ export function whatsappLink(message) {
   return message ? `${base}?text=${encodeURIComponent(message)}` : base;
 }
 
-/** Google Maps search link for a centre (no coordinates invented). */
-export function mapsLink(centre) {
-  const query = [SITE.name, ...centre.lines, centre.name, SITE.city].join(", ");
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
-}

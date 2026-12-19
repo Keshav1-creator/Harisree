@@ -4,7 +4,6 @@ import { FACULTY } from "../../data/faculty";
 import { SITE } from "../../data/site";
 import useReveal from "../../hooks/useReveal";
 import usePageMeta from "../../hooks/usePageMeta";
-import Button from "../../components/ui/Button";
 import Icon from "../../components/ui/Icon";
 import PageHero from "../../components/sections/PageHero/PageHero";
 import JoinCTA from "../../components/sections/JoinCTA/JoinCTA";
@@ -23,28 +22,22 @@ const VALUES = [
 
 export default function About() {
   const scope = useRef(null);
-  usePageMeta({
-    title: "About",
-    description: `About ${SITE.name}: patient teachers, structured learning and a supportive community in ${SITE.city}.`,
-  });
+  usePageMeta({ title: "About" });
   useReveal(scope);
 
   return (
     <div ref={scope}>
       <PageHero
-        title="Music teaches us to listen differently"
-        lead="Harisree Jeevan's Music Academy brings committed teachers, structured learning and a supportive community together, for children and adults."
+        title="Music teaches us to listen differently."
+        lead={SITE.name}
         photo="violin2"
         frame="var(--color-marigold)"
-      >
-        <Button to="/courses">Browse courses</Button>
-        <Button to="/faculty" variant="ghost">Meet the faculty</Button>
-      </PageHero>
+      />
 
       <section className="section" aria-labelledby="story-title">
         <div className={`wrap ${styles.story}`}>
           <div data-reveal>
-            <h2 className="h2" id="story-title">A creative home for every kind of musician</h2>
+            <h2 className="h2" id="story-title">A creative home for every kind of musician.</h2>
             <p className={styles.copy}>
               Harisree Jeevan's Music Academy was built on a simple belief: great teaching can help every student
               discover a deeper connection with music.
@@ -55,11 +48,11 @@ export default function About() {
             </p>
           </div>
           <div className={styles.facts} data-stagger>
-            <div className={styles.fact}><b>{COURSES.length}</b><span>Courses, from Carnatic vocal to keyboard</span></div>
-            <div className={styles.fact}><b>{FACULTY.length}</b><span>Teachers, led by founder Jeevan Nandan</span></div>
+            <div className={styles.fact}><b>{COURSES.length}</b><span>Courses</span></div>
+            <div className={styles.fact}><b>{FACULTY.length}</b><span>Teachers</span></div>
             <div className={`${styles.fact} ${styles.factWide}`}>
               <b>{SITE.centres.length}</b>
-              <span>Centres in {SITE.city}: {SITE.centres.map((c) => c.name).join(" and ")}</span>
+              <span>Centres: {SITE.centres.map((c) => c.name).join(" and ")}</span>
             </div>
           </div>
         </div>
@@ -84,8 +77,7 @@ export default function About() {
         <div className="wrap">
           <div className="head" data-reveal>
             <div>
-              <h2 className="h2" id="values-title">Built around the learner</h2>
-              <p>What guides every class at Harisree.</p>
+              <h2 className="h2" id="values-title">Built around the learner.</h2>
             </div>
           </div>
           <div className={styles.values} data-stagger>

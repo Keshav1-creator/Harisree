@@ -10,7 +10,6 @@ export default function VoiceQuote({ showNumbers = true }) {
       <div className={`wrap ${styles.grid} ${showNumbers ? "" : styles.solo}`}>
         <figure data-reveal>
           <blockquote>{FACULTY_QUOTE}</blockquote>
-          <figcaption>The Harisree faculty</figcaption>
         </figure>
         {showNumbers && (
           <div className={styles.nums} data-stagger>

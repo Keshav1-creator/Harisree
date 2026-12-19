@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { SITE, whatsappLink, mapsLink } from "../../data/site";
+import { SITE, whatsappLink } from "../../data/site";
 import useReveal from "../../hooks/useReveal";
 import usePageMeta from "../../hooks/usePageMeta";
 import Button from "../../components/ui/Button";
@@ -10,29 +10,23 @@ import styles from "./Contact.module.css";
 
 export default function Contact() {
   const scope = useRef(null);
-  usePageMeta({
-    title: "Contact",
-    description: `Call ${SITE.phones.map((p) => p.display).join(" or ")}, WhatsApp or visit our centres at ${SITE.centres.map((c) => c.name).join(" and ")}, ${SITE.city}.`,
-  });
+  usePageMeta({ title: "Contact" });
   useReveal(scope);
 
   return (
     <div ref={scope}>
       <PageHero
-        title="Let's make music happen"
+        title="Let’s make music happen."
         lead="Questions, enquiries, or a first hello — we’d love to hear from you."
         photo="guitar"
         frame="var(--color-marigold)"
         shape="wide"
-      >
-        <Button href={whatsappLink()} icon="whatsapp">Message on WhatsApp</Button>
-        <Button href={`tel:${SITE.phones[0].tel}`} variant="ghost" icon="phone">Call {SITE.phones[0].display}</Button>
-      </PageHero>
+      />
 
       <section className="section" aria-label="Contact details and centres">
         <div className={`wrap ${styles.grid}`}>
           <div>
-            <h2 className="h2" data-reveal>We're here to help</h2>
+            <h2 className="h2" data-reveal>We’re here to help.</h2>
             <ul className={styles.channels} data-stagger>
               <li>
                 <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="card card--hover">
@@ -61,13 +55,12 @@ export default function Contact() {
           </div>
 
           <div>
-            <h2 className="h2" data-reveal>Two places to learn</h2>
+            <h2 className="h2" data-reveal>Two places to learn.</h2>
             <div className={styles.centres} data-stagger>
               {SITE.centres.map((c, i) => (
                 <article key={c.name} className={`${styles.centre} ${i ? styles.alt : ""}`}>
                   <h3><Icon name="pin" />{c.name}</h3>
-                  <address>{c.lines.map((line, j) => <span key={j}>{line}<br /></span>)}{SITE.city}</address>
-                  <a className="tlink" href={mapsLink(c)} target="_blank" rel="noopener noreferrer">Find on Google Maps</a>
+                  <address>{c.lines.join(", ")}.</address>
                 </article>
               ))}
             </div>
@@ -76,9 +69,10 @@ export default function Contact() {
       </section>
 
       <JoinCTA
-        title="Find the right class, in the right place"
+        title="Find the right class, in the right place."
         text={false}
         showSteps={false}
+        actions={<Button variant="deep" href={whatsappLink()} icon="whatsapp">Start a WhatsApp chat</Button>}
       />
     </div>
   );

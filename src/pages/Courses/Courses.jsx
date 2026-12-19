@@ -1,6 +1,6 @@
 import { useRef } from "react";
-import { FAMILIES, COURSES, coursesByFamily } from "../../data/courses";
-import { SITE, whatsappLink } from "../../data/site";
+import { FAMILIES, coursesByFamily } from "../../data/courses";
+import { whatsappLink } from "../../data/site";
 import useReveal from "../../hooks/useReveal";
 import usePageMeta from "../../hooks/usePageMeta";
 import Button from "../../components/ui/Button";
@@ -29,9 +29,9 @@ function CourseCard({ course: c }) {
           href={enquiry(c.title)}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`Ask about ${c.title} on WhatsApp`}
+          aria-label={`Enquire about ${c.title}`}
         >
-          Ask on WhatsApp <Icon name="arrow" />
+          Enquire <Icon name="arrow" />
         </a>
       </div>
     </article>
@@ -40,23 +40,19 @@ function CourseCard({ course: c }) {
 
 export default function Courses() {
   const scope = useRef(null);
-  usePageMeta({
-    title: "Courses",
-    description: `${COURSES.map((c) => c.title).join(", ")} classes in ${SITE.city}, for every age and starting point.`,
-  });
+  usePageMeta({ title: "Courses" });
   useReveal(scope);
 
   return (
     <div ref={scope}>
       <PageHero
-        title="Learn the music you love"
+        title="Learn the music you love."
         lead="Thoughtfully designed lessons for every age and every starting point. Whether you are picking up an instrument for the first time or shaping your performance skills, there is a place for you here."
         photo="violin"
         frame="var(--color-leaf)"
         shape="wide"
       >
         <Button href={whatsappLink("Hi Harisree! I'd like to ask about a course.")} icon="whatsapp">Ask about a course</Button>
-        <Button to="/admissions" variant="ghost">How admissions work</Button>
       </PageHero>
 
       <section className="section" aria-label="Courses">
@@ -82,12 +78,10 @@ export default function Courses() {
             <div>
               <h2 id="also-title">Not sure where to begin?</h2>
               <p>
-                Tell us what you enjoy and we'll help you find the right class. Our faculty also teach veena and drawing.
+                Tell us what you enjoy and we’ll help you find the right class.
               </p>
             </div>
-            <Button variant="deep" href={whatsappLink("Hi Harisree! I'm not sure which course to choose. Can you help?")} icon="whatsapp">
-              Get a recommendation
-            </Button>
+            <Button variant="deep" to="/contact">Speak with us</Button>
           </div>
         </div>
       </section>

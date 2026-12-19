@@ -48,3 +48,4 @@ src/
 - `src/data/events.js`: the year of each event was assumed (2026). Confirm.
 - `src/data/products.js`: star ratings and review counts are hidden until verified (`RATINGS_VERIFIED`). Confirm prices, the "Free delivery, ships in 2–4 days" line, and replace hotlinked or stand-in product photos.
 - Replace the Unsplash stock photos in `public/images/photos/` with the academy's own photos, and add teacher portraits.
+- Visible copy uses the live site's wording. Exceptions: "Past event" labels on event cards, the Courses/Teachers/Centres figure labels, and the "Kozhikode" locality in the MusicSchool schema in `index.html` (confirm or remove).

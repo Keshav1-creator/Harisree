@@ -1,20 +1,8 @@
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.empty {
-  display: grid; grid-template-columns: auto 1fr auto; gap: var(--space-6); align-items: center;
-  background: var(--tint-blush); border-radius: var(--radius-xl); padding: 36px 40px;
-}
-.emptyIcon { width: 64px; height: 64px; border-radius: 18px; background: #fff; color: var(--color-hibiscus); display: grid; place-items: center; }
-.emptyIcon svg { width: 30px; height: 30px; }
-.empty h3 { font-size: 24px; line-height: 1.2; }
-.empty p { margin-top: 6px; color: var(--color-text-2); max-width: 52ch; }
 
 @media (max-width: 1080px) {
   .grid { grid-template-columns: 1fr 1fr; }
-  .empty { grid-template-columns: auto 1fr; }
-  .empty :global(.btn) { grid-column: 1 / -1; justify-self: start; }
 }
 @media (max-width: 640px) {
   .grid { grid-template-columns: 1fr; }
-  .empty { grid-template-columns: 1fr; padding: 28px 22px; border-radius: var(--radius-lg); }
-  .empty :global(.btn) { width: 100%; }
 }

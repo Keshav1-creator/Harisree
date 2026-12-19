@@ -14,9 +14,9 @@ export default function CourseKeys({ className = "" }) {
       <ul className={styles.keys}>
         {COURSES.map((c) => (
           <li key={c.id}>
-            <Link className={styles.key} to={`/courses#${c.id}`} aria-label={c.title}>
+            <Link className={styles.key} to={`/courses#${c.id}`}>
               <Icon name={c.icon} />
-              <span>{c.key}</span>
+              <span>{c.title}</span>
             </Link>
           </li>
         ))}

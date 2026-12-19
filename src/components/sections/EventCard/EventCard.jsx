@@ -18,7 +18,7 @@ export default function EventCard({ event, showDate = true }) {
         {past && <span className={styles.status}>Past event</span>}
       </div>
       <div className={styles.body}>
-        <span className={styles.where}><Icon name="pin" />{event.venue}{showDate && ` · ${event.time}`}</span>
+        <span className={styles.where}><Icon name="pin" />{event.venue}{showDate && ` • ${event.time}`}</span>
         <h3>{event.title}</h3>
         <p>{event.description}</p>
       </div>

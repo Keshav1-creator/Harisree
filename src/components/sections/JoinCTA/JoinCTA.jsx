@@ -1,10 +1,9 @@
 import { ADMISSION_STEPS } from "../../../data/admissions";
-import { SITE, whatsappLink } from "../../../data/site";
 import Button from "../../ui/Button";
 import styles from "./JoinCTA.module.css";
 
 /** Gold call-to-action card with the four admission steps. */
-export default function JoinCTA({ title = "Ready for your first class?", text, showSteps = true, actions }) {
+export default function JoinCTA({ title = "Ready when you are.", text, showSteps = true, actions }) {
   return (
     <section className={`section section--flush-top`} aria-labelledby="join-title">
       <div className="wrap">
@@ -13,15 +12,12 @@ export default function JoinCTA({ title = "Ready for your first class?", text, s
             <div>
               <h2 className="h2" id="join-title">{title}</h2>
               {text !== false && (
-                <p>{text ?? "Tell us about the learner and the course you have in mind. We'll guide you through the rest."}</p>
+                <p>{text ?? "Send us a quick message and we’ll guide you through the next step."}</p>
               )}
             </div>
             <div className={styles.actions}>
               {actions ?? (
-                <>
-                  <Button variant="deep" href={whatsappLink()} icon="whatsapp">Enquire on WhatsApp</Button>
-                  <Button variant="ghost" href={`tel:${SITE.phones[0].tel}`} icon="phone">Call us</Button>
-                </>
+                <Button variant="deep" to="/contact">Make an enquiry</Button>
               )}
             </div>
           </div>

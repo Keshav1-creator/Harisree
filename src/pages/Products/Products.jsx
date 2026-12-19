@@ -74,7 +74,7 @@ function ProductCard({ product }) {
         </p>
         {product.variants && (
           <fieldset className={styles.variants}>
-            <legend>Colour: <b>{variant}</b></legend>
+            <legend>Available colours: <b>{variant}</b></legend>
             <div>
               {product.variants.map((v) => (
                 <button
@@ -91,7 +91,7 @@ function ProductCard({ product }) {
             </div>
           </fieldset>
         )}
-        <p className={styles.delivery}>Free delivery · Usually ships in 2–4 days</p>
+        <p className={styles.delivery}>Free delivery • Usually ships in 2–4 days</p>
         <button type="button" className={`btn btn--gold btn--sm ${styles.buy}`} onClick={buy} aria-label={`Buy ${product.name} on WhatsApp`}>
           <Icon name="whatsapp" />Buy now
         </button>
@@ -105,10 +105,7 @@ export default function Products() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All");
   const deferredQuery = useDeferredValue(query);
-  usePageMeta({
-    title: "Harisree Musicals shop",
-    description: "Guitars, keyboards, violins, percussion and accessories from Harisree Musicals. Order on WhatsApp.",
-  });
+  usePageMeta({ title: "Harisree Musicals" });
   useReveal(scope);
 
   const visible = useMemo(() => {
@@ -126,7 +123,7 @@ export default function Products() {
         <div className={`wrap ${styles.heroGrid}`}>
           <div data-page-hero>
             <p className={styles.brand}>Harisree Musicals</p>
-            <h1 id="shop-title" className="h1">Find your sound</h1>
+            <h1 id="shop-title" className="h1">Find your sound.</h1>
             <p className="lead">Hand-picked instruments and essentials for every stage of your musical journey.</p>
             <form className={styles.search} role="search" onSubmit={(e) => e.preventDefault()}>
               <Icon name="search" />
@@ -136,7 +133,7 @@ export default function Products() {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search instruments"
+                placeholder="Search guitars, keyboards, accessories..."
                 autoComplete="off"
               />
             </form>
@@ -145,7 +142,7 @@ export default function Products() {
             <span className={styles.helpIcon}><Icon name="spark" /></span>
             <p>Need help choosing?</p>
             <strong>Message us directly on WhatsApp</strong>
-            <Button href={shopLink(HELP_MESSAGE)} icon="whatsapp">Ask for advice</Button>
+            <Button href={shopLink(HELP_MESSAGE)} icon="whatsapp">Enquire now</Button>
           </aside>
         </div>
       </section>

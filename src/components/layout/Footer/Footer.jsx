@@ -10,7 +10,7 @@ const FOOTER_LINKS = [
   { to: "/faculty", label: "Faculty" },
   { to: "/events", label: "Events" },
   { to: "/admissions", label: "Admissions" },
-  { to: "/products", label: "Harisree Musicals shop" },
+  { to: "/products", label: "Harisree Musicals" },
 ];
 
 export default function Footer() {
@@ -39,7 +39,7 @@ export default function Footer() {
           ))}
         </div>
         <div className={styles.base}>
-          <span>© {new Date().getFullYear()} {SITE.name}</span>
+          <span>© {new Date().getFullYear()} {SITE.name}. All Rights Reserved.</span>
           <nav aria-label="Footer">
             {FOOTER_LINKS.map((l) => <Link key={l.to} to={l.to}>{l.label}</Link>)}
           </nav>

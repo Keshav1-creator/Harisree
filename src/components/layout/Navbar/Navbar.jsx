@@ -43,7 +43,7 @@ export default function Navbar() {
 
         <nav className={styles.nav} aria-label="Main">
           {NAV_LINKS.map((l) => (
-            <NavLink key={l.to} to={l.to} className={linkClass}>{l.label}</NavLink>
+            <NavLink key={l.to} to={l.to} end className={linkClass}>{l.label}</NavLink>
           ))}
           <Button to="/admissions" size="sm">Admissions</Button>
         </nav>
@@ -67,7 +67,7 @@ export default function Navbar() {
             onClick={(e) => e.target.closest("a") && setOpen(false)}
           >
             {NAV_LINKS.map((l) => (
-              <NavLink key={l.to} to={l.to} className={linkClass}>{l.label}</NavLink>
+              <NavLink key={l.to} to={l.to} end className={linkClass}>{l.label}</NavLink>
             ))}
             <Button to="/admissions">Admissions</Button>
           </nav>

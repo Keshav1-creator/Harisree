@@ -2,6 +2,7 @@
 .hero { background: var(--color-sandal); padding: 40px 0 0; overflow: hidden; }
 .keys { margin-top: var(--space-9); }
 .heroGrid { display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--space-9); align-items: center; }
+.kicker { font-weight: 700; color: var(--color-hibiscus); margin-bottom: var(--space-4); }
 .lead { margin-top: var(--space-6); }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
 .places { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 28px; font-size: 15px; font-weight: 500; color: var(--color-text-2); }
@@ -27,6 +28,13 @@
 .tag i { width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; color: #fff; flex: none; }
 .tag i svg { width: 18px; height: 18px; }
 .tag small { display: block; font-weight: 500; color: var(--color-text-2); font-size: 13px; }
+.seal {
+  z-index: 2; left: -18px; top: 28px; width: 112px; height: 112px; border-radius: 50%;
+  background: var(--color-marigold); color: var(--color-rosewood); display: grid; place-content: center; text-align: center;
+  box-shadow: var(--shadow-float); line-height: 1.1; rotate: -8deg;
+}
+.seal span { font-size: 13px; font-weight: 700; }
+.seal b { font: 750 15px/1.1 var(--font-display); }
 .tag1 { left: 30%; bottom: 0; }
 .tag1 i { background: var(--color-leaf); }
 .tag2 { right: 6%; top: 250px; }
@@ -66,6 +74,9 @@
   .pRound { top: 0; }
   .pWide { bottom: 20px; height: 120px; }
   .tag { font-size: 13px; padding: 8px 10px; }
+  .seal { width: 88px; height: 88px; left: -6px; top: 12px; }
+  .seal b { font-size: 12px; }
+  .seal span { font-size: 11px; }
   .tag2 { right: 2%; top: 160px; }
   .tag1 { left: 18%; bottom: 0; }
   .teachers { grid-template-columns: 1fr 1fr; }
