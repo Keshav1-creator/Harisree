@@ -19,6 +19,9 @@
 .card p { font-size: 15px; color: var(--color-text-2); padding: 4px 10px 0; line-height: 1.45; }
 .card .role { font-weight: 700; color: var(--color-hibiscus); font-size: 14px; }
 .lead { grid-column: span 2; }
+.detailed .face { height: 200px; }
+.detailed h3 { font-size: 22px; }
+.detailed p { font-size: 16px; }
 .badge { margin: 8px 10px 0; align-self: start; }
 
 @media (max-width: 1080px) {

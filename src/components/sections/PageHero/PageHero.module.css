@@ -19,3 +19,6 @@
   .photo { height: 240px; margin-right: 8px; }
   .round { height: auto; max-width: 260px; }
 }
+@media (max-width: 480px) {
+  .actions :global(.btn) { flex: 1 1 100%; }
+}

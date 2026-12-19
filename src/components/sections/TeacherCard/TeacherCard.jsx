@@ -4,7 +4,7 @@ import styles from "./TeacherCard.module.css";
 export default function TeacherCard({ teacher, detailed = false }) {
   const { initials, name, role, bio, subjects, color, lead } = teacher;
   return (
-    <article className={`card card--hover ${styles.card} ${lead ? styles.lead : ""}`} style={{ "--c": color }}>
+    <article className={`card card--hover ${styles.card} ${lead && !detailed ? styles.lead : ""} ${detailed ? styles.detailed : ""}`} style={{ "--c": color }}>
       <div className={styles.face}><span aria-hidden="true">{initials}</span></div>
       <h3>{name}</h3>
       {lead && <span className={`pill ${styles.badge}`}>{role}</span>}

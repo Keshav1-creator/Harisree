@@ -9,13 +9,13 @@ export default function PageHero({ id = "page-title", title, lead, children, pho
   return (
     <section className={styles.hero} aria-labelledby={id}>
       <div className={`wrap ${styles.grid} ${photo ? "" : styles.single}`}>
-        <div className={styles.copy} data-hero>
+        <div className={styles.copy} data-page-hero>
           <h1 id={id} className="h1">{title}</h1>
           {lead && <p className="lead">{lead}</p>}
           {children && <div className={styles.actions}>{children}</div>}
         </div>
         {photo && (
-          <div className={`frame ${styles.photo} ${styles[shape]}`} style={{ "--frame": frame }} data-hero-photo>
+          <div className={`frame ${styles.photo} ${styles[shape]}`} style={{ "--frame": frame }} data-page-hero-photo>
             <Photo name={photo} alt={photoAlt} priority sizes="(max-width: 1080px) 100vw, 480px" />
           </div>
         )}

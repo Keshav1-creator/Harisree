@@ -1,0 +1,28 @@
+.story { display: grid; grid-template-columns: 1.2fr 1fr; gap: var(--space-10); align-items: center; }
+.copy { margin-top: var(--space-5); color: var(--color-text-2); max-width: 56ch; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.fact { border-radius: var(--radius-lg); padding: var(--space-6); background: var(--color-rosewood); color: var(--color-text-on-dark); }
+.fact b { display: block; font: 800 56px/1 var(--font-display); color: var(--color-marigold); }
+.fact span { display: block; margin-top: var(--space-2); font-size: 15px; }
+.fact:nth-child(2) b { color: var(--color-peach); }
+.factWide { grid-column: 1 / -1; display: flex; align-items: center; gap: 20px; }
+.factWide b { color: var(--color-lotus); }
+.factWide span { margin: 0; }
+
+.purpose { display: grid; grid-template-columns: 1fr 1.4fr; gap: var(--space-10); align-items: center; }
+.twoUp { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.whiteTile { background: #fff; }
+
+.values { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+
+@media (max-width: 1080px) {
+  .story, .purpose { grid-template-columns: 1fr; gap: var(--space-8); }
+}
+@media (max-width: 760px) {
+  .twoUp, .values { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .fact { padding: 20px; }
+  .fact b { font-size: 44px; }
+}
+.whiteTile :global(.tile__icon) { background: var(--tile-bg); }

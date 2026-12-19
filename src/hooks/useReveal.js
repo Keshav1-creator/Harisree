@@ -14,6 +14,15 @@ export default function useReveal(scope) {
       mm.add(MOTION_OK, () => {
         const base = { autoAlpha: 0, y: 28, duration: 0.8, ease: "power3.out", clearProps: "transform,opacity,visibility" };
 
+        // Inner page hero entrance.
+        const heroCopy = gsap.utils.toArray("[data-page-hero] > *", scope.current);
+        if (heroCopy.length) {
+          const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+          tl.from(heroCopy, { y: 28, autoAlpha: 0, duration: 0.8, stagger: 0.1 });
+          const photo = gsap.utils.toArray("[data-page-hero-photo]", scope.current);
+          if (photo.length) tl.from(photo, { scale: 0.94, autoAlpha: 0, duration: 0.9, clearProps: "transform,opacity,visibility" }, 0.15);
+        }
+
         gsap.utils.toArray("[data-reveal]", scope.current).forEach((el) => {
           gsap.from(el, { ...base, scrollTrigger: { trigger: el, start: "top 90%", once: true } });
         });
