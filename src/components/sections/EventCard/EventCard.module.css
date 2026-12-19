@@ -8,7 +8,7 @@
 }
 .date b { font: 800 26px/1 var(--font-display); }
 .date span { font-weight: 700; font-size: 13px; text-transform: uppercase; margin-top: 2px; }
-.date small { font-size: 12px; color: var(--color-text-2); margin-top: 3px; }
+.date small { font-size: 13px; color: var(--color-text-2); margin-top: 3px; }
 .status {
   position: absolute; right: 16px; top: 16px; background: var(--color-rosewood); color: #fff;
   font-size: 13px; font-weight: 700; padding: 6px 10px; border-radius: 8px;

@@ -1,8 +1,10 @@
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
 const parts = (iso) => {
   const d = new Date(`${iso}T00:00:00`);
   return {
-    day: d.toLocaleDateString("en-IN", { day: "2-digit" }),
-    month: d.toLocaleDateString("en-IN", { month: "short" }),
+    day: String(d.getDate()).padStart(2, "0"),
+    month: MONTHS[d.getMonth()],
     year: d.getFullYear(),
     weekday: d.toLocaleDateString("en-IN", { weekday: "long" }),
     long: d.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }),
