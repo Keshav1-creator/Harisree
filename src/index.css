@@ -190,8 +190,8 @@ h3 { font-family: var(--font-display); font-weight: 750; color: var(--color-rose
 }
 
 /* Offset photo frame, used on page heroes */
-.frame { position: relative; border-radius: var(--radius-lg); box-shadow: 14px 14px 0 var(--frame, var(--color-hibiscus)); }
-.frame img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.frame { position: relative; overflow: hidden; border-radius: var(--radius-lg); box-shadow: 14px 14px 0 var(--frame, var(--color-hibiscus)); }
+.frame img { width: 100%; height: 100%; object-fit: cover; }
 
 @media (max-width: 640px) {
   .head { flex-direction: column; align-items: start; }

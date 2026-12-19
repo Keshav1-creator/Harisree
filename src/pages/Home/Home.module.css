@@ -1,5 +1,5 @@
 /* Hero */
-.hero { background: var(--color-sandal); padding: 40px 0 0; overflow: hidden; }
+.hero { background: var(--color-sandal); padding: 40px 0 88px; overflow: hidden; }
 .heroGrid { display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--space-9); align-items: center; }
 .lead { margin-top: var(--space-6); }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
@@ -16,9 +16,8 @@
   left: 0; top: 10px; width: 52%; height: 470px; border-radius: 220px 220px 28px 28px;
   background: var(--color-hibiscus); box-shadow: 14px 14px 0 var(--color-hibiscus);
 }
-.pMain img, .pWide img { border-radius: inherit; }
+.pMain, .pRound, .pWide { overflow: hidden; } /* clip photo to the frame shape; own box-shadow still shows */
 .pRound { right: 4%; top: 10px; width: 38%; aspect-ratio: 1; border-radius: 50%; box-shadow: -10px 10px 0 var(--color-marigold); }
-.pRound img { border-radius: 50%; }
 .pWide { right: 4%; bottom: 30px; width: 40%; height: 190px; border-radius: 28px 28px 28px 110px; box-shadow: 10px 10px 0 var(--color-leaf); }
 .tag {
   z-index: 2; display: inline-flex; align-items: center; gap: 10px; background: #fff; border-radius: 14px;
@@ -32,7 +31,6 @@
 .tag2 { right: 6%; top: 250px; }
 .tag2 i { background: var(--color-hibiscus); }
 
-.swaras { margin-top: var(--space-9); }
 
 /* Courses */
 .famNote { margin-top: 18px; font-size: 16px; color: var(--color-text-2); }
@@ -60,7 +58,7 @@
   .whyGrid { gap: 40px; }
 }
 @media (max-width: 640px) {
-  .hero { padding-top: 20px; }
+  .hero { padding: 20px 0 64px; }
   .heroGrid { gap: 32px; }
   .actions :global(.btn) { flex: 1 1 100%; }
   .stack { height: 380px; margin-top: 8px; }
@@ -70,7 +68,6 @@
   .tag { font-size: 13px; padding: 8px 10px; }
   .tag2 { right: 2%; top: 160px; }
   .tag1 { left: 18%; bottom: 0; }
-  .swaras { margin-top: 40px; }
   .teachers { grid-template-columns: 1fr 1fr; }
   .points, .events { grid-template-columns: 1fr; }
   .whyPhoto { height: 220px; }
