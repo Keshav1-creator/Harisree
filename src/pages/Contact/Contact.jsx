@@ -20,7 +20,7 @@ export default function Contact() {
     <div ref={scope}>
       <PageHero
         title="Let's make music happen"
-        lead="Questions, enquiries, or a first hello. We'd love to hear from you."
+        lead="Questions, enquiries, or a first hello — we’d love to hear from you."
         photo="guitar"
         frame="var(--color-marigold)"
         shape="wide"
@@ -77,7 +77,7 @@ export default function Contact() {
 
       <JoinCTA
         title="Find the right class, in the right place"
-        text="Tell us which centre is closest and what you'd like to learn. We'll suggest a class and timing."
+        text={false}
         showSteps={false}
       />
     </div>

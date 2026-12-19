@@ -12,7 +12,9 @@ export default function JoinCTA({ title = "Ready for your first class?", text, s
           <div className={styles.top}>
             <div>
               <h2 className="h2" id="join-title">{title}</h2>
-              <p>{text ?? "Tell us about the learner and the course you have in mind. We'll guide you through the rest."}</p>
+              {text !== false && (
+                <p>{text ?? "Tell us about the learner and the course you have in mind. We'll guide you through the rest."}</p>
+              )}
             </div>
             <div className={styles.actions}>
               <Button variant="deep" href={whatsappLink()} icon="whatsapp">Enquire on WhatsApp</Button>

@@ -1,4 +1,4 @@
-/** The eight courses, grouped into three families. Copy comes from the original /courses page. */
+/** The eight courses, grouped into three families. title, subtitle and summary match the live /courses page word for word; `short` is the home page one-liner. */
 export const FAMILIES = [
   { id: "instruments", title: "Instruments", icon: "note" },
   { id: "voice", title: "Voice", icon: "mic" },
@@ -13,31 +13,31 @@ export const COURSES = [
     photo: "violin", icon: "note",
   },
   {
-    id: "flute", family: "instruments", title: "Flute", subtitle: "Carnatic and Hindustani",
+    id: "flute", family: "instruments", title: "Flute", subtitle: "Carnatic & Hindustani",
     short: "Carnatic and Hindustani",
     summary: "Develop breath control, fingering and melodic confidence.",
     icon: "flute",
   },
   {
-    id: "keyboard", family: "instruments", title: "Keyboard and piano", subtitle: "Western and contemporary",
+    id: "keyboard", family: "instruments", title: "Keyboard & Piano", subtitle: "Western & contemporary",
     short: "Technique and chords",
     summary: "Explore foundational technique, chords and musical expression.",
     photo: "piano", icon: "note",
   },
   {
-    id: "guitar", family: "instruments", title: "Guitar", subtitle: "Acoustic and electric",
+    id: "guitar", family: "instruments", title: "Guitar", subtitle: "Acoustic & electric",
     short: "Acoustic and electric",
     summary: "From first chords to performance-ready playing and style.",
     photo: "guitar2", icon: "note",
   },
   {
-    id: "carnatic-vocal", family: "voice", title: "Carnatic vocal", subtitle: "Classical music",
+    id: "carnatic-vocal", family: "voice", title: "Classical Music", subtitle: "Carnatic vocal",
     short: "Ragas, talas, voice culture",
     summary: "Build a strong command of ragas, talas, voice culture and expression.",
     photo: "mic", icon: "mic",
   },
   {
-    id: "karaoke", family: "voice", title: "Karaoke and voice", subtitle: "Performance coaching",
+    id: "karaoke", family: "voice", title: "Karaoke & Voice", subtitle: "Performance coaching",
     short: "Stage presence",
     summary: "Find your stage presence and sing with greater confidence.",
     icon: "mic",
@@ -49,7 +49,7 @@ export const COURSES = [
     photo: "drums", icon: "drum",
   },
   {
-    id: "dance", family: "rhythm", title: "Classical dance", subtitle: "Indian dance forms",
+    id: "dance", family: "rhythm", title: "Classical Dance", subtitle: "Indian dance forms",
     short: "Indian dance forms",
     summary: "Discover movement, rhythm and classical storytelling traditions.",
     icon: "dance",
