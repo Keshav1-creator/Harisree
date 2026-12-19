@@ -1,0 +1,21 @@
+.hero { background: var(--color-sandal); padding: 48px 0 80px; overflow: hidden; }
+.grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: var(--space-9); align-items: center; }
+.single { grid-template-columns: 1fr; }
+.copy .h1 { font-size: clamp(40px, 5vw, 68px); }
+.copy :global(.lead) { margin-top: var(--space-6); }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: var(--space-8); }
+.photo { height: 360px; margin-right: 14px; }
+.arch { border-radius: 200px 200px 28px 28px; max-width: 400px; justify-self: center; width: 100%; }
+.wide { border-radius: 28px 28px 28px 110px; }
+.round { border-radius: 50%; aspect-ratio: 1; height: auto; max-width: 360px; justify-self: center; width: 100%; }
+
+@media (max-width: 1080px) {
+  .grid { grid-template-columns: 1fr; gap: var(--space-8); }
+  .photo { height: 300px; justify-self: start; }
+  .arch { max-width: 340px; }
+}
+@media (max-width: 640px) {
+  .hero { padding: 24px 0 56px; }
+  .photo { height: 240px; margin-right: 8px; }
+  .round { height: auto; max-width: 260px; }
+}

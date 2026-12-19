@@ -1,0 +1,20 @@
+.event { display: grid; grid-template-rows: 200px auto; overflow: hidden; }
+.media { position: relative; overflow: hidden; }
+.media img { width: 100%; height: 100%; object-fit: cover; transition: scale .6s var(--ease-out); }
+.event:hover .media img { scale: 1.05; }
+.date {
+  position: absolute; left: 16px; top: 16px; background: #fff; border-radius: 14px; padding: 8px 12px;
+  display: grid; justify-items: center; line-height: 1; color: var(--color-rosewood); box-shadow: var(--shadow-float);
+}
+.date b { font: 800 26px/1 var(--font-display); }
+.date span { font-weight: 700; font-size: 13px; text-transform: uppercase; margin-top: 2px; }
+.date small { font-size: 12px; color: var(--color-text-2); margin-top: 3px; }
+.status {
+  position: absolute; right: 16px; top: 16px; background: var(--color-rosewood); color: #fff;
+  font-size: 13px; font-weight: 700; padding: 6px 10px; border-radius: 8px;
+}
+.body { padding: 22px 24px 26px; }
+.where { font-size: 14px; font-weight: 700; color: var(--color-hibiscus); display: flex; align-items: center; gap: 6px; }
+.where svg { width: 16px; height: 16px; flex: none; }
+.body h3 { font-size: 22px; line-height: 1.2; margin: 8px 0 6px; }
+.body p { font-size: 16px; color: var(--color-text-2); }

@@ -1,17 +1,75 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#5a050b" />
-    <meta name="description" content="Harisree Jeevan's Music Academy — learn, create and perform." />
-    <link rel="apple-touch-icon" href="/logo_png.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Harisree Jeevan's Music Academy | Music classes in Kozhikode</title>
+    <meta name="description" content="Carnatic vocal, violin, flute, tabla, keyboard, guitar, karaoke and classical dance classes for children and adults. Two centres in Kozhikode: Pantheerankavu and Eranjippalam." />
+    <meta name="theme-color" content="#4A1A26" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
-    <title>Harisree Jeevan's Music Academy</title>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Harisree Jeevan's Music Academy" />
+    <meta property="og:title" content="Harisree Jeevan's Music Academy | Music classes in Kozhikode" />
+    <meta property="og:description" content="Carnatic vocal, violin, flute, tabla, keyboard, guitar, karaoke and classical dance. Two centres in Kozhikode." />
+    <meta property="og:url" content="https://harisreemusicals.com/" />
+    <meta property="og:image" content="https://harisreemusicals.com/images/logo.png" />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Fonts: Bricolage Grotesque (display) + DM Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" />
+
+    <!-- Above-the-fold hero photos -->
+    <link rel="preload" as="image" type="image/webp" href="/images/photos/violinist-480.webp" imagesrcset="/images/photos/violinist-480.webp 480w, /images/photos/violinist-800.webp 800w" imagesizes="(max-width: 640px) 52vw, 300px" fetchpriority="high" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "MusicSchool",
+            "@id": "https://harisreemusicals.com/#pantheerankavu",
+            "name": "Harisree Jeevan's Music Academy, Pantheerankavu",
+            "url": "https://harisreemusicals.com/",
+            "logo": "https://harisreemusicals.com/images/logo.png",
+            "telephone": ["+919744547790", "+917356358460"],
+            "email": "jeevannandan@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "2nd Floor, Ayisha Building, near Ponkudam Jewellery, Old Manakkadavu Road",
+              "addressLocality": "Pantheerankavu, Kozhikode",
+              "addressRegion": "Kerala",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "MusicSchool",
+            "@id": "https://harisreemusicals.com/#eranjippalam",
+            "name": "Harisree Jeevan's Music Academy, Eranjippalam",
+            "url": "https://harisreemusicals.com/",
+            "logo": "https://harisreemusicals.com/images/logo.png",
+            "telephone": ["+919744547790", "+917356358460"],
+            "email": "jeevannandan@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "3rd Floor, City Light Building, near Surya Silks, Wayanad Road",
+              "addressLocality": "Eranjippalam, Kozhikode",
+              "addressRegion": "Kerala",
+              "addressCountry": "IN"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
+    <noscript>Harisree Jeevan's Music Academy, Kozhikode. Call +91 97445 47790 or +91 73563 58460, or email jeevannandan@gmail.com.</noscript>
     <div id="root"></div>
-    <script type="module" src="/src/index.js"></script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

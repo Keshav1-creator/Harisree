@@ -1,0 +1,26 @@
+.voice { background: var(--color-rosewood); color: #fff; }
+.grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--space-10); align-items: center; }
+.solo { grid-template-columns: minmax(0, 900px); }
+.voice blockquote { font: 700 clamp(28px, 3.4vw, 46px)/1.15 var(--font-display); letter-spacing: -.02em; text-wrap: balance; }
+.voice blockquote::before {
+  content: ""; display: block; width: 56px; height: 8px; border-radius: 4px;
+  background: var(--color-marigold); margin-bottom: 28px;
+}
+.voice figcaption { margin-top: var(--space-6); font-size: 16px; color: var(--color-text-on-dark-2); }
+.nums { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.num { border-radius: var(--radius-lg); padding: var(--space-6); background: var(--color-rosewood-2); }
+.num b { display: block; font: 800 56px/1 var(--font-display); }
+.num span { display: block; margin-top: var(--space-2); font-size: 15px; color: var(--color-text-on-dark); }
+.num:nth-child(1) b { color: var(--color-marigold); }
+.num:nth-child(2) b { color: var(--color-peach); }
+.num:nth-child(3) b { color: var(--color-lotus); }
+.wide { grid-column: 1 / -1; display: flex; align-items: center; gap: 20px; }
+.wide span { margin: 0; }
+
+@media (max-width: 1080px) {
+  .grid { grid-template-columns: 1fr; gap: 48px; }
+}
+@media (max-width: 640px) {
+  .num b { font-size: 44px; }
+  .num { padding: 20px; }
+}

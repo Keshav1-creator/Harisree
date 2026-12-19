@@ -1,0 +1,30 @@
+.card { padding: 10px 10px 20px; display: flex; flex-direction: column; }
+.face {
+  height: 160px; border-radius: 18px; background: var(--c); display: grid; place-items: center;
+  position: relative; overflow: hidden; margin-bottom: var(--space-4);
+}
+.face span {
+  width: 84px; height: 84px; border-radius: 50%; background: rgba(255, 255, 255, .92); display: grid; place-items: center;
+  font: 750 30px/1 var(--font-display); color: var(--color-rosewood); position: relative; z-index: 1;
+  transition: scale var(--dur) var(--ease-out);
+}
+.face::after {
+  content: ""; position: absolute; width: 120px; height: 120px; border-radius: 50%;
+  border: 18px solid rgba(255, 255, 255, .2); right: -40px; bottom: -40px;
+  transition: translate .4s var(--ease-out);
+}
+.card:hover .face span { scale: 1.06; }
+.card:hover .face::after { translate: -10px -10px; }
+.card h3 { font-size: 19px; line-height: 1.2; padding: 0 10px; }
+.card p { font-size: 15px; color: var(--color-text-2); padding: 4px 10px 0; line-height: 1.45; }
+.card .role { font-weight: 700; color: var(--color-hibiscus); font-size: 14px; }
+.lead { grid-column: span 2; }
+.badge { margin: 8px 10px 0; align-self: start; }
+
+@media (max-width: 1080px) {
+  .lead { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .face { height: 120px; }
+  .face span { width: 68px; height: 68px; font-size: 24px; }
+}
