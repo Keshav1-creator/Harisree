@@ -1,5 +1,6 @@
 /* Hero */
-.hero { background: var(--color-sandal); padding: 40px 0 88px; overflow: hidden; }
+.hero { background: var(--color-sandal); padding: 40px 0 0; overflow: hidden; }
+.keys { margin-top: var(--space-9); }
 .heroGrid { display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--space-9); align-items: center; }
 .lead { margin-top: var(--space-6); }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
@@ -58,7 +59,8 @@
   .whyGrid { gap: 40px; }
 }
 @media (max-width: 640px) {
-  .hero { padding: 20px 0 64px; }
+  .hero { padding: 20px 0 0; }
+  .keys { margin-top: 40px; }
   .heroGrid { gap: 32px; }
   .actions :global(.btn) { flex: 1 1 100%; }
   .stack { height: 380px; margin-top: 8px; }

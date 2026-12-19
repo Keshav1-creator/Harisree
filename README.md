@@ -26,7 +26,7 @@ src/
   components/
     layout/              SiteLayout, Navbar, Footer, ScrollToTop
     ui/                  small building blocks: Button, Icon, Photo, BrandMark, SectionHead
-    sections/            page sections reused across pages: PageHero, SwaraKeys (not used for now),
+    sections/            page sections reused across pages: PageHero, CourseKeys, SwaraKeys (not used for now),
                          CourseFamilies, TeacherCard, VoiceQuote, EventCard, JoinCTA
   pages/<Page>/          one folder per route: <Page>.jsx + <Page>.module.css
   data/                  all site content: contact details, courses, faculty, events,

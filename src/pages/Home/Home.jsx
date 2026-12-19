@@ -11,6 +11,7 @@ import Button from "../../components/ui/Button";
 import Icon from "../../components/ui/Icon";
 import Photo from "../../components/ui/Photo";
 import SectionHead from "../../components/ui/SectionHead";
+import CourseKeys from "../../components/sections/CourseKeys/CourseKeys";
 import CourseFamilies from "../../components/sections/CourseFamilies/CourseFamilies";
 import TeacherCard from "../../components/sections/TeacherCard/TeacherCard";
 import VoiceQuote from "../../components/sections/VoiceQuote/VoiceQuote";
@@ -38,7 +39,8 @@ export default function Home() {
         const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
         tl.from("[data-hero] > *", { y: 32, autoAlpha: 0, duration: 0.8, stagger: 0.1 })
           .from("[data-stack] [data-photo]", { scale: 0.92, autoAlpha: 0, duration: 0.9, stagger: 0.12 }, 0.15)
-          .from("[data-stack] [data-tag]", { y: 16, autoAlpha: 0, duration: 0.6, stagger: 0.12, ease: "back.out(1.8)" }, 0.7);
+          .from("[data-stack] [data-tag]", { y: 16, autoAlpha: 0, duration: 0.6, stagger: 0.12, ease: "back.out(1.8)" }, 0.7)
+          .from("[data-keys]", { y: 40, autoAlpha: 0, duration: 0.8 }, 0.4);
       });
       mm.add(`${MOTION_OK} and (min-width: 1081px)`, () => {
         gsap.utils.toArray("[data-stack] [data-depth]").forEach((el) => {
@@ -89,6 +91,7 @@ export default function Home() {
             </div>
           </div>
 
+          <div data-keys><CourseKeys className={styles.keys} /></div>
         </div>
       </section>
 
