@@ -17,7 +17,7 @@ export const EVENTS = [
   },
   {
     id: "guitar-masterclass", title: "Guitar Masterclass", date: "2026-09-05", time: "3:00 PM",
-    venue: "Eranjippalam centre", photo: "guitar2",
+    venue: "Eranhipaalam centre", photo: "guitar2",
     description: "Discover advanced guitar techniques and how to bring your best self to the stage.",
   },
 ];

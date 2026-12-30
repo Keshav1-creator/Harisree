@@ -18,7 +18,7 @@ export const FACULTY = [
   },
   {
     initials: "V", name: "Vivekanand", role: "Guitar & Keyboard Instructor",
-    bio: "Guitar and keyboard classes at Eranjippalam.", color: "var(--color-lotus)",
+    bio: "Guitar and keyboard classes at Eranhipaalam.", color: "var(--color-lotus)",
   },
   {
     initials: "R", name: "Rajesh", role: "Drawing Teacher",

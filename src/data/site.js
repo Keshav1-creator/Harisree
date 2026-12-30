@@ -12,11 +12,11 @@ export const SITE = {
   centres: [
     {
       name: "Pantheerankavu",
-      lines: ["2nd Floor, Ayisha Building", "near Ponkudam Jewellery", "Old Manakkadavu Road"],
+      lines: ["2nd Floor, Ayisha Building", "Near Ponkudam Jewellery", "Old Manakkadavu Road", "Calicut-19, Keralam"],
     },
     {
-      name: "Eranjippalam",
-      lines: ["3rd Floor, City Light Building", "near Surya Silks", "Wayanad Road"],
+      name: "Eranhipaalam",
+      lines: ["1st Floor, R K Building", "Near Galaxy Apartments", "Sarovaram Bio Park", "Calicut-20, Keralam"],
     },
   ],
 };
